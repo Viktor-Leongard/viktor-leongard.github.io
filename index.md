@@ -1,3 +1,3 @@
 # viktor-leongard.github.io
 
-Root site hosting `app-ads.txt` for Google AdMob app verification across all published apps (publisher `pub-2063517769456432`).
+Root site hosting `app-ads.txt` for the developer's published apps. Ads come from Unity LevelPlay with Unity Ads.
